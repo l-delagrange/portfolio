@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio – Lucien DELAGRANGE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remplaced inline styles by external stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="nav-left">
+      <div class="nav-dot"></div>
+      <span>Portfolio</span>
+    </div>
+    <div class="nav-links">
+      <a href="#hero">Accueil</a>
+      <a href="#experience">Expérience</a>
+      <a href="#competences">Compétences</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="theme-toggle" id="theme-toggle">
+        <span class="theme-toggle-icon" id="theme-icon">🌙</span>
+        <span id="theme-label">Mode sombre</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+
+  <!-- HERO avec ta photo -->
+  <!--<section id="hero">
+    <div class="hero">
+      <img src="FullSizeRender-7.JPG" class="hero-pic" alt="Lucien DELAGRANGE" />
+      <div class="hero-content">
+        <div class="hero-tagline">Réseaux · Cybersécurité · Infrastructures</div>
+        <h1 class="hero-title">Lucien <span class="gradient">DELAGRANGE</span></h1>
+        <p class="hero-baseline">
+          Étudiant en BUT Réseaux & Télécoms – Parcours Cybersécurité / Pilotage de Projets Réseaux.
+        </p>
+        <p class="hero-meta">
+          Je conçois, sécurise et supervise des infrastructures réseaux, en intégrant directement les enseignements de l’IUT dans mes missions en alternance.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#projets"><button class="btn-primary">Voir les projets</button></a>
+          <a href="#contact"><button class="btn-ghost">Me contacter</button></a>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Administration réseaux</span>
+          <span class="pill">Cybersécurité</span>
+          <span class="pill">Supervision & monitoring</span>
+          <span class="pill">Gestion de projets</span>
+        </div>
+      </div>
+    
+      <img src="FullSizeRender-7.JPG" class="hero-pic" alt="Lucien DELAGRANGE" />
+      
+      <aside class="hero-right">
+        <div class="hero-chip">Profil</div>
+        <h2 class="hero-card-title">BUT Réseaux & Télécoms – IUT Nord Franche-Comté</h2>
+        <p class="hero-card-text">
+          Parcours orienté pilotage de projets réseaux et cybersécurité, avec une forte composante infrastructures, supervision, automatisation et gestion de projets techniques.
+        </p>
+        <div class="hero-metadata">
+          <div class="hero-meta-block">
+            <div class="hero-meta-label">Localisation</div><div class="hero-meta-value">Montbéliard · France</div>
+          </div>
+          <div class="hero-meta-block">
+            <div class="hero-meta-label">Rythme</div><div class="hero-meta-value">Alternance / apprentissage</div>
+          </div>
+          <div class="hero-meta-block">
+            <div class="hero-meta-label">Focus</div><div class="hero-meta-value">Infrastructures, cybersécurité, projets</div>
+          </div>
+          <div class="hero-meta-block">
+            <div class="hero-meta-label">Disponibilité</div><div class="hero-meta-value">Stage / alternance / CDI selon profil</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>-->
+<section id="hero">
+  <div class="hero" style="display:flex;align-items:center;gap:52px;justify-content:center;flex-wrap:wrap;">
+    <!-- Colonne texte à gauche -->
+    <div class="hero-content" style="min-width:260px;flex:1;">
+      <div class="hero-tagline">Réseaux · Cybersécurité · Infrastructures</div>
+      <h1 class="hero-title">Lucien <span class="gradient">DELAGRANGE</span></h1>
+      <p class="hero-baseline">
+        Étudiant en BUT Réseaux & Télécoms – Pilotage de Projets Réseaux
+      </p>
+      <p class="hero-meta">
+        Je conçois, sécurise et supervise des infrastructures réseaux, en intégrant directement les enseignements de BUT R&T dans mes missions d'alternant chez Orange
+      </p>
+      <div class="hero-cta-row">
+        <a href="#projets"><button class="btn-primary">Voir les projets</button></a>
+        <a href="#contact"><button class="btn-ghost">Me contacter</button></a>
+      </div>
+      <!--<div class="pill-row">
+        <span class="pill">Administration réseaux</span>
+        <span class="pill">Cybersécurité</span>
+        <span class="pill">Supervision & monitoring</span>
+        <span class="pill">Gestion de projets</span>
+      </div>-->
+    </div>
+
+    <!-- Photo au centre dans un cadran propre -->
+    <div >
+      <img src="lucien.JPG" alt="Lucien DELAGRANGE" style="width:240px;height:340px;object-fit:cover;border-radius:22px;box-shadow:0 5px 24px rgba(90,110,140,0.09);border:2.9px solid #00aaff1c;">
+      <!--<div style="margin-top:14px;font-weight:700;font-size:18.5px;letter-spacing:.03em;color:#222;text-align:center;">
+        Lucien Delagrange
+      </div>
+      <div style="margin-top:3px;font-size:14.5px;color:#7c7c85;font-weight:500;text-align:center;">
+        Étudiant BUT Réseaux & Télécoms
+      </div>-->
+    </div>
+
+    <!-- Profil à droite -->
+    <aside class="hero-right" style="min-width:260px;">
+      <div class="hero-chip">Profil</div>
+      <h2 class="hero-card-title">BUT Réseaux & Télécoms – IUT Nord Franche-Comté</h2>
+      <p class="
+">
+        Parcours orienté pilotage de projets réseaux, avec une forte composante infrastructures, supervision, automatisation et gestion de projets techniques.
+      </p>
+      <div class="hero-metadata">
+        <div class="hero-meta-block">
+          <div class="hero-meta-label">Localisation</div>
+          <div class="hero-meta-value">Montbéliard · France</div>
+        </div>
+        <div class="hero-meta-block">
+          <div class="hero-meta-label">Rythme</div>
+          <div class="hero-meta-value">Alternance</div>
+        </div>
+        <div class="hero-meta-block">
+          <div class="hero-meta-label">Focus</div>
+          <div class="hero-meta-value">Infrastructures, cybersécurité, projets</div>
+        </div>
+        <div class="hero-meta-block">
+          <div class="hero-meta-label">Disponibilité</div>
+          <div class="hero-meta-value">Alternance / CDI selon profil</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+
+  <!-- EXPÉRIENCE -->
+  <section id="experience">
+  <div class="section-label">Expérience</div>
+  <h2 class="section-title">Expériences professionnelles & formation</h2>
+  <!--<p class="section-subtitle">
+    Synthèse de mon parcours : alternances, stages et missions terrain.
+  </p>-->
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">sept. 2025 – aujourd’hui</div>
+      <div>
+        <div class="timeline-main-title">Chargé d'affaires — Orange</div>
+        <div class="timeline-location">Besançon, Bourgogne‑Franche‑Comté · Contrat en alternance</div>
+        <div class="timeline-text">
+          Gestion de projet technique, analyse et résolution de problèmes. Travail sur dossiers techniques et coordination avec équipes opérationnelles sur site.
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">sept. 2023 – aujourd’hui</div>
+      <div>
+        <div class="timeline-main-title">Étudiant — BUT Réseaux & Télécommunications</div>
+        <div class="timeline-location">IUT Nord Franche‑Comté · Montbéliard</div>
+        <div class="timeline-text">
+          Parcours Pilotage de projets réseaux : administration d'infrastructures, supervision, automatisation et gestion de projets.
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">juin 2025 – août 2025</div>
+      <div>
+        <div class="timeline-main-title">Cariste — Boissons de Siebenthal SA</div>
+        <div class="timeline-location">Yverdon‑les‑Bains, Suisse · CDD</div>
+        <div class="timeline-text">
+          Gestion des flux logistiques : réception, stockage, préparation et expédition des commandes. Conduite de chariots élévateurs et optimisation de l'espace de stockage.
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">mai 2025 – juin 2025</div>
+      <div>
+        <div class="timeline-main-title">Chargée d'affaires (stage) — Orange</div>
+        <div class="timeline-location">Besançon, Bourgogne‑Franche‑Comté · Stage</div>
+        <div class="timeline-text">
+          Stage de fin de 2ème année BUT : participation à la gestion de projet technique, résolution d'incidents et rédaction de livrables.
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">sept. 2023 – août 2024</div>
+      <div>
+        <div class="timeline-main-title">Apprentissage Réseaux & Telecom — Azylis</div>
+        <div class="timeline-location">Vercel‑Villedieu‑le‑Camp, Bourgogne‑Franche‑Comté · Contrat en alternance</div>
+        <div class="timeline-text">
+          Helpdesk, interventions sur site client, déploiement de solution téléphonique, intégration réseau et maintenance de parcs informatiques.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences">
+    <div class="section-label">COMPÉTENCES</div>
+    <h2 class="section-title">Des compétences a administration systeme et commercial.</h2>
+    <p class="section-subtitle">
+      Administration de réseaux, sécurisation des infrastructures, supervision, scripting et gestion de projets : un socle technique solide complété par des compétences transverses en communication et pilotage.
+    </p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-title">Réseaux & Infrastructures</div>
+        <div class="card-subtitle">Conception, configuration, exploitation</div>
+        <ul class="card-list">
+          <li>Routing & switching (VLAN, routage)</li>
+          <li>Services réseaux (DHCP, DNS, VPN, NAT)</li>
+          <li>Wi-Fi, QoS, segmentation, IPv4/IPv6</li>
+          <li>Virtualisation / lab (GNS3, VirtualBox…)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Sécurisation</div>
+        <div class="card-subtitle">Protection systèmes</div>
+        <ul class="card-list">
+          <li>Durcissement systèmes (Linux / Windows)</li>
+          <li>Pare-feux, filtrage, VPN & tunnels sécurisés</li>
+          <li>Surveillance des logs & détection d’incidents</li>
+          <li>Sensibilisation utilisateurs et bonnes pratiques</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Supervision & Automatisation</div>
+        <div class="card-subtitle">Visibilité et pilotage</div>
+        <ul class="card-list">
+          <li>SNMP, MRTG / outils de monitoring</li>
+          <li>Tableaux de bord et indicateurs</li>
+          <li>Scripts d’automatisation (bash / Python)</li>
+          <li>Documentation technique & procédures</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Gestion de projets</div>
+        <div class="card-subtitle">Pilotage d’actions réseaux</div>
+        <ul class="card-list">
+          <li>Recueil du besoin & rédaction de cahiers des charges</li>
+          <li>Planification, suivi, reporting</li>
+          <li>Coordination avec les équipes et prestataires</li>
+          <li>Capitalisation et retours d’expérience</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Communication</div>
+        <div class="card-subtitle">Écrite & orale</div>
+        <ul class="card-list">
+          <li>Rédaction de dossiers et livrables techniques</li>
+          <li>Présentation de projets à des non-spécialistes</li>
+          <li>Travail en équipe et en mode projet</li>
+          <li>Anglais technique</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Veille & apprentissage</div>
+        <div class="card-subtitle">Toujours en évolution</div>
+        <ul class="card-list">
+          <li>Veille sur les vulnérabilités et bonnes pratiques</li>
+          <li>Auto-formation sur de nouveaux outils</li>
+          <li>Curiosité pour l’infrastructure terrain</li>
+          <li>Expérimentation en labo / environnements de test</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCES (idem avant) 
+  <section id="experiences">
+    <div class="section-label">Expériences</div>
+    <h2 class="section-title">Des missions reliées à l’infrastructure.</h2>
+    <p class="section-subtitle">
+      Les projets menés en entreprise et à l’IUT ont pour point commun la mise en œuvre
+      de solutions opérationnelles : configuration, sécurisation, documentation.
+    </p>
+    <div class="grid-2">
+      <div class="card">
+        <div class="tag">Alternance</div>
+        <div class="project-title">Technicien réseaux / cybersécurité</div>
+        <p class="meta-line">Entreprise · Ville · 2024 – 2025</p>
+        <p class="project-text">
+          Gestion d’un réseau d’entreprise : configuration équipements, incidents, supervision…
+        </p>
+      </div>
+      <div class="card">
+        <div class="tag">Projet IUT</div>
+        <div class="project-title">Supervision réseau</div>
+        <p class="meta-line">IUT · Projet de semestre</p>
+        <p class="project-text">
+          Déploiement de la supervision, collecte SNMP, alertes de seuil, documentation.
+        </p>
+      </div>
+    </div>
+  </section>-->
+
+  <!-- CARROUSEL CIRCULAIRE POUR CERTIFICATIONS -->
+  <!--<section id="certifications">
+    <div class="section-label">Certifications</div>
+    <h2 class="section-title">Certifications Cisco</h2>
+    <p class="section-subtitle">
+      Quelques-unes de mes certifications réseaux, sécurité et Cisco obtenues ou en cours.
+    </p>
+    <div class="carousel-container">
+      <div class="carousel">
+        <div class="card" style="transform: rotateY(0deg) translateZ(250px);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Cisco_logo_blue_2016.svg" alt="CCNA" />
+          <p>CCNA Routing & Switching</p>
+        </div>
+        <div class="card" style="transform: rotateY(72deg) translateZ(250px);">
+          <img src="https://seeklogo.com/images/C/cisco-certified-network-associate-ccna-logo-D92D0DD6DC-seeklogo.com.png" alt="CCNA Security" />
+          <p>CCNA Security</p>
+        </div>
+        <div class="card" style="transform: rotateY(144deg) translateZ(250px);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Cisco_Networking_Academy_logo.svg" alt="Cisco CyberOps" />
+          <p>Cisco CyberOps</p>
+        </div>
+        <div class="card" style="transform: rotateY(216deg) translateZ(250px);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Cisco_logo_blue_2016.svg" alt="CCNP" />
+          <p>CCNP Enterprise</p>
+        </div>
+        <div class="card" style="transform: rotateY(288deg) translateZ(250px);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Cisco_logo_blue_2016.svg" alt="IT Essentials" />
+          <p>IT Essentials</p>
+        </div>
+      </div>
+    </div>
+  </section>-->
+
+  <section id="certifications">
+  <div class="section-label">CERTIFICATIONS</div>
+  <h2 class="section-title">Certifications Cisco</h2>
+  <p class="section-subtitle">
+    Quelques-unes de mes certifications réseaux, sécurité Cisco obtenues.
+  </p>
+  <div class="carousel-container" id="carouselContainer">
+    <div class="carousel" id="carouselRotation" style="width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:rotate 20s linear infinite;">
+
+      <!-- CARTE 1 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(0deg) translateZ(430px);">
+        <embed src="c1.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+
+      <!-- CARTE 2 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(51deg) translateZ(430px);">
+        <embed src="c2.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+
+      <!-- CARTE 3 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(102deg) translateZ(430px);">
+        <embed src="c3.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+
+      <!-- CARTE 4 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(154deg) translateZ(430px);">
+        <embed src="c4.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+
+      <!-- CARTE 5 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(205deg) translateZ(430px);">
+        <embed src="c5.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+      <!-- CARTE 6 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(257deg) translateZ(430px);">
+        <embed src="c5.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+      <!-- CARTE 7 -->
+      <div class="card" style="
+        position:absolute; top:50%; left:50%; margin:-90px -160px;
+        width:320px;height:229px;
+        background:#fff;box-shadow:0 8px 22px rgba(30,70,110,0.12);
+        border-radius:17px;border:2px solid #dde2f0; display:flex;overflow:hidden;
+        transform:rotateY(308deg) translateZ(430px);">
+        <embed src="c5.pdf#page=1" type="application/pdf"
+          style="width:100%;height:100%;border:0;background:#f5f7fa;">
+      </div>
+
+    </div>
+  </div>
+ 
+  <style>
+    #certifications .carousel {
+      transform-style: preserve-3d;
+      animation: rotate 20s linear infinite;
+    }
+    #certifications .carousel.paused {
+      animation-play-state: paused !important;
+    }
+    #certifications .carousel .card {transition: box-shadow 0.22s;}
+    @keyframes rotate {
+      from {transform: rotateY(0deg);}
+      to   {transform: rotateY(360deg);}
+    }
+    @media (max-width:600px){
+      #certifications .carousel-container, #certifications .carousel {width:98vw!important;height:140px!important;}
+      #certifications .carousel .card {
+        width:94vw!important; min-width:0!important;
+        height:110px!important; margin-left:calc(-47vw) !important; margin-top:-55px !important;
+      }
+      #certifications .carousel .card embed {width:100%!important;height:100%!important;}
+    }
+  </style>
+</section>
+
+
+  <!-- PROJETS -->
+  <section id="projets">
+    <div class="section-label">Projets</div>
+    <h2 class="section-title">Projets techniques</h2>
+    <p class="section-subtitle">Exemples de projets en sécurité, réseaux, automatisation…</p>
+    <div class="grid-2">
+      <div class="card">
+        <div class="tag">Projet entreprise</div>
+        <div class="project-title">Projet – Saint Jean</div>
+        <p class="project-text">
+           Sur le projet Saint Jean, j’ai réalisé mon premier ordre de travail pour l’envoi en travaux au partenaire. Cette mission m’a permis de commencer à me familiariser avec la manipulation des logiciels internes et d’acquérir une première autonomie. L’accompagnement de mon tuteur m’a aidé à comprendre les procédures à suivre et l’importance de la rigueur dans la préparation des ordres de travail pour les techniciens.
+
+</p>
+
+
+        
+
+<img src="A2.png" alt="Lucien DELAGRANGE" style="width:340px;height:240px;object-fit:cover;border-radius:22px;box-shadow:0 5px 24px rgba(90,110,140,0.09);border:2.9px solid #00aaff1c;">
+      </div>
+      <div class="card" style="display: flex; align-items: flex-start; gap: 20px;">
+<div>
+        <div class="tag">Projet entreprise</div>
+        <div class="project-title">Déploiement fibre optique centre-ville de Besançon</div>
+        <p class="project-text">
+          Dans le cadre des travaux de déploiement de la fibre optique au centre-ville de Besançon, j’ai dû réaliser de nombreux contrôles d’utilisation du génie civil, j’ai travaillé en binôme avec plusieurs collègues sur un volume important de bâtiments (environ 200 à 300 immeubles). J’ai assuré la rédaction de fiches contrastes pour l’ensemble des adductions contrôlées, en y fournissant des photos des malfaçons à l’appui pour un volume de 24. J’ai aussi réalisé le suivi global des visites à l’aide d’un tableur Excel partagé avec l’équipe. Cette mission m’a permis de développer mes capacités organisationnelles, mais aussi de renforcer ma capacité à travailler en équipe.
+        </p>
+</div>
+        <img src="A1.JPG" alt="Lucien DELAGRANGE" style="width:240px;height:340px;object-fit:cover;border-radius:22px;box-shadow:0 5px 24px rgba(90,110,140,0.09);border:2.9px solid #00aaff1c;">
+      </div>
+      <div class="card">
+        <div class="tag">Projet entreprise</div>
+        <div class="project-title">Projet - Charles Edouard Guillaume</div>
+        <p class="project-text">
+          Lors de mon second projet Charles Edouard Guillaume, j’ai participé à une visite terrain et contribué à la réalisation d’un ordre de travail pour la distribution 1, avec l’aide de mon tuteur. Cette visite m’a appris à observer avec un regard technique et à relier les éléments constatés sur place aux documents de notre logiciel métier. J’ai pris conscience de la responsabilité que représente la préparation d’un ordre de travail, car une erreur peut avoir des conséquences sur le déploiement du réseau fibre et la suite des opérations.
+        </p>
+      </div>
+      <div class="card">
+        <div class="tag">Apprentissages critiques</div>
+        <div class="project-title">Voici les apprentissages critiques du BUT R&T liés à mes compétence professionnels</div>
+        <p class="project-text">
+          AC34.01PilPro : Rédaction appel d’offres/cahier charges technique RT
+<br><br>
+          AC22.01 : Déployer/caractériser systèmes transmissions complexes
+<br><br>
+          AC31.06 : Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">Une question, un projet, une idée ? Parlons-en !</h2>
+    <p class="section-subtitle">
+      Ouvert aux opportunités en réseaux, cybersécurité et infrastructures.
+    </p>
+    <div class="contact-box">
+      <div class="contact-label">Coordonnées</div>
+      <div class="contact-row">
+        <span>📍 Besançon, France</span>
+        <span>✉️ <a href="mailto:lucien.delagrange@gmail.com">
+          lucien.delagrange@gmail.com
+        </a></span>
+        <span>🔗 <a href="https://www.linkedin.com/in/lucien-delagrange-b02387273/" target="_blank">LinkedIn</a></span>
+      </div>
+
+      <!-- Formulaire de contact -->
+      <form action="https://formspree.io/f/xqarbgkl" method="POST" style="margin-top:28px;">
+        <div style="margin-bottom:18px;">
+          <label for="contact-name" style="display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--text-color);">Nom</label>
+          <input type="text" id="contact-name" name="name" required 
+            style="width:100%;padding:10px 12px;border:1.5px solid var(--card-border);border-radius:8px;background:var(--card-bg);color:var(--text-color);font-size:14px;outline:none;transition:border 0.2s;">
+        </div>
+
+        <div style="margin-bottom:18px;">
+          <label for="contact-email" style="display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--text-color);">Email</label>
+          <input type="email" id="contact-email" name="email" required 
+            style="width:100%;padding:10px 12px;border:1.5px solid var(--card-border);border-radius:8px;background:var(--card-bg);color:var(--text-color);font-size:14px;outline:none;transition:border 0.2s;">
+        </div>
+
+        <div style="margin-bottom:20px;">
+          <label for="contact-message" style="display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--text-color);">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required 
+            style="width:100%;padding:10px 12px;border:1.5px solid var(--card-border);border-radius:8px;background:var(--card-bg);color:var(--text-color);font-size:14px;outline:none;resize:vertical;transition:border 0.2s;font-family:inherit;"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:20%;">
+          Envoyer le message
+        </button>
+      </form>
+
+      <!-- Boutons rapides (existants) -->
+      <div class="hero-cta-row" style="margin-top:20px;">
+        <a href="#hero">
+          <button class="btn-ghost">Retour en haut</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 · Lucien DELAGRANGE · Portfolio
+</footer>
+
+<script>
+  // Gestion du thème clair / sombre avec mémorisation
+  const body = document.body;
+  const toggleBtn = document.getElementById('theme-toggle');
+  const iconSpan = document.getElementById('theme-icon');
+  const labelSpan = document.getElementById('theme-label');
+  function setTheme(theme) {
+    if (theme === 'light') {
+      body.classList.add('light-theme');
+      iconSpan.textContent = '☀️';
+      labelSpan.textContent = 'Mode clair';
+    } else {
+      body.classList.remove('light-theme');
+      iconSpan.textContent = '🌙';
+      labelSpan.textContent = 'Mode sombre';
+    }
+    localStorage.setItem('theme', theme);
+  }
+  (function initTheme() {
+    const stored = localStorage.getItem('theme');
+    if (stored === 'light' || stored === 'dark') {
+      setTheme(stored);
+    } else {
+      const prefersDark = window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches;
+      setTheme(prefersDark ? 'dark' : 'light');
+    }
+  })();
+  toggleBtn.addEventListener('click', () => {
+    const isLight = body.classList.contains('light-theme');
+    setTheme(isLight ? 'dark' : 'light');
+  });
+  
+  // Gestion du pause/play du carrousel au hover
+  const carouselContainer = document.getElementById('carouselContainer');
+  const carouselRotation = document.getElementById('carouselRotation');
+  
+  if (carouselContainer && carouselRotation) {
+    carouselContainer.addEventListener('mouseenter', () => {
+      carouselRotation.classList.add('paused');
+    });
+    
+    carouselContainer.addEventListener('mouseleave', () => {
+      carouselRotation.classList.remove('paused');
+    });
+  }
+</script>
+</body>
+</html>
